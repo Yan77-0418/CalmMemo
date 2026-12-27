@@ -4,10 +4,19 @@
 <meta charset="UTF-8" data-page-node-id="GtVV9My2vXVMGl04zLzmTR">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="WQ2APNmlUOeLZ5zRmMt5Un">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet" data-page-node-id="grEV0UY4wzBWSBgw8Ow6rb">
+<meta name="color-scheme" content="light">
 <title>CalmMemo 静笺</title>
-<link rel="icon" type="image/png" href="assets/logo.png?v=20261226fo">
-<link rel="apple-touch-icon" href="assets/logo.png?v=20261226fo">
-<link rel="stylesheet" href="css/style.css?v=20261226fo" data-page-node-id="VNNuEWrZhyDyziXfFNqFIG">
+<link rel="icon" type="image/png" href="assets/logo.png?v=20261227p">
+<link rel="apple-touch-icon" href="assets/logo.png?v=20261227p">
+<link rel="stylesheet" href="css/style.css?v=20261227p" data-page-node-id="VNNuEWrZhyDyziXfFNqFIG">
+<!-- 关键滚动条样式内联：嵌入式预览环境会回退到系统黑粗条，故隐藏所有原生滚动条，由脚本自绘浅色细滑块 -->
+<style>
+html,body,:root,*,*::before,*::after{color-scheme:light!important;scrollbar-width:none!important;scrollbar-color:transparent transparent!important}
+*::-webkit-scrollbar{width:0!important;height:0!important;display:none!important;-webkit-appearance:none!important;appearance:none!important}
+html,body{height:100%;overflow:hidden!important}
+#app{height:100vh;overflow-y:auto;overflow-x:hidden}
+body.settings-page #app{overflow:hidden}
+</style>
 </head>
 <body data-page-node-id="TVjiVDhn1tXIoVjjtfjEZS">
 <!-- 本地版：数据存当前浏览器，账号密码登录，离线可用，数据自己掌控 -->
@@ -16,7 +25,7 @@
   <aside class="sidebar" data-page-node-id="Hc41nvAL3DpVRLx2TSfHbG">
     <div class="brand" data-page-node-id="msFLZQaaa8i3uDUT751rJA">
       <div class="brand-mark" aria-hidden="true" data-page-node-id="91wFUrW9Dcw0WPWKxH8S72">
-        <img src="assets/logo.png?v=20261226fo" alt="CalmMemo 静笺">
+        <img src="assets/logo.png?v=20261227p" alt="CalmMemo 静笺">
       </div>
       <div class="brand-title" data-page-node-id="d5NbPig9lru5whiIAlZ9Kn">CalmMemo 静笺</div>
       <button id="navToggle" class="nav-toggle in-sidebar" type="button" title="收起侧边栏（Ctrl+B）" aria-label="收起侧边栏" aria-expanded="true" data-page-node-id="M80GZHjyjyFfAr8slShmcu">
@@ -66,24 +75,25 @@
 
 <!-- 本地版：数据存当前浏览器，账号密码登录，无需联网、无需云端 -->
 <!-- PDF.js：网页内渲染 PDF，不依赖浏览器/系统 PDF 插件 -->
-<script src="js/vendor/pdf.min.js?v=20261226fo"></script>
+<script src="js/vendor/pdf.min.js?v=20261227p"></script>
 <script>window.__LOCAL_MODE__ = true;</script>
-<script src="js/local-api.js?v=20261226fo"></script>
-<script src="js/utils.js?v=20261226fo"></script>
-<script src="js/store.js?v=20261226fo"></script>
-<script src="js/seed.js?v=20261226fo"></script>
-<script src="js/auth.js?v=20261226fo"></script>
-<script src="js/views-tree.js?v=20261226fo"></script>
-<script src="js/views-deed.js?v=20261226fo"></script>
-<script src="js/views-overview.js?v=20261226fo"></script>
-<script src="js/views-life.js?v=20261226fo"></script>
-<script src="js/smart-engine.js?v=20261226fo"></script>
-<script src="js/views-smart.js?v=20261226fo"></script>
-<script src="js/views-user.js?v=20261226fo"></script>
-<script src="js/views-trash.js?v=20261226fo"></script>
-<script src="js/views-timeline.js?v=20261226fo"></script>
-<script src="js/views-materials.js?v=20261226fo"></script>
-<script src="js/app.js?v=20261226fo"></script>
+<script src="js/local-api.js?v=20261227p"></script>
+<script src="js/utils.js?v=20261227p"></script>
+<script src="js/rich-editor.js?v=20261227p"></script>
+<script src="js/store.js?v=20261227p"></script>
+<script src="js/seed.js?v=20261227p"></script>
+<script src="js/auth.js?v=20261227p"></script>
+<script src="js/views-tree.js?v=20261227p"></script>
+<script src="js/views-deed.js?v=20261227p"></script>
+<script src="js/views-overview.js?v=20261227p"></script>
+<script src="js/views-life.js?v=20261227p"></script>
+<script src="js/smart-engine.js?v=20261227p"></script>
+<script src="js/views-smart.js?v=20261227p"></script>
+<script src="js/views-user.js?v=20261227p"></script>
+<script src="js/views-trash.js?v=20261227p"></script>
+<script src="js/views-timeline.js?v=20261227p"></script>
+<script src="js/views-materials.js?v=20261227p"></script>
+<script src="js/app.js?v=20261227p"></script>
 <style>
 .demo-badge{position:fixed;right:14px;bottom:14px;z-index:9999;max-width:330px;
   padding:10px 14px;border-radius:11px;font-size:12px;line-height:1.7;color:#4a3f2b;
